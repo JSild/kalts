@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalandus ja Linnuvaatlus Tudengiselts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#" onclick="showSection('avaleht'); return false;">
+      <img src="pildid/logo.png" alt="KALTS logo" style="height:38px;width:auto;" />
+      <span class="logo-text">KALTS</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#" onclick="showSection('avaleht'); return false;" id="nav-avaleht" class="active">Avaleht</a></li>
+      <li><a href="#" onclick="showSection('meist'); return false;" id="nav-meist">Meist</a></li>
+      <li><a href="#" onclick="showSection('galerii'); return false;" id="nav-galerii">Galerii</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════ AVALEHT ═══════════════ -->
+<section id="avaleht" class="active">
+
+  <div class="hero">
+    <div class="hero-icons">🎣 🦅</div>
+    <h1>Kalandus ja Linnuvaatlus<br>Tudengiselts</h1>
+    <p>Ühendame tudengeid, kes armastavad loodust — kalapüük rahulikes veekogudes ja haruldaste lindude vaatlemine Eesti metsades.</p>
+    <div class="hero-btns">
+      <button class="btn btn-primary" onclick="showSection('meist')">Tutvu meiega</button>
+      <button class="btn btn-outline" onclick="showSection('galerii')">Vaata galeriid</button>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-num">9</div>
+        <div class="stat-label">Aktiivset liiget</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7</div>
+        <div class="stat-label">Kuud tegutsetud</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Ühisüritust</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Uudised</span>
+      <h2 class="section-title">Viimased tegemised</h2>
+      <p class="section-sub">Mida oleme viimase aja jooksul ette võtnud</p>
+    </div>
+
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-img" style="background: linear-gradient(135deg, #ddeef4, #c8ddd9);">🏆</div>
+        <div class="news-body">
+          <div class="news-meta"><span class="news-date">Aprill 2026</span></div>
+          <h3>Aprilli võistlused on avatud!</h3>
+          <p>Hääletamine "Kuu parim kala" ja "Kuu parim lind" tiitlite nimel on käimas — saada oma parim foto sisse!</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-img" style="background: linear-gradient(135deg, #ddeef4, #a8c8d4);">🦢</div>
+        <div class="news-body">
+          <div class="news-meta"><span class="news-date">Märts 2026</span></div>
+          <h3>Kevadrände vaatluspäev Emajõel</h3>
+          <p>Üle 30 liikme osales vaatluspäeval — registreeriti 28 erinevat linnuliiki. Laululuigede parv oli õhtu tipphetk.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-img" style="background: linear-gradient(135deg, #f5f0e8, #e8dfd0);">🎣</div>
+        <div class="news-body">
+          <div class="news-meta"><span class="news-date">Veebruar 2026</span></div>
+          <h3>Talvine jääkalapüük Võrtsjärvel</h3>
+          <p>Kümme liiget püüdsid ühiselt üle 15 kg kala. Kati Lepik võitis kuu tiitli 890-grammise ahvenaga!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ MEIST ═══════════════ -->
+<section id="meist">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Meie selts</span>
+      <h2 class="section-title">Kes me oleme</h2>
+      <p class="section-sub">Loodussõprade kogukond, mis ühendab kalastajaid ja linnuvaatlejaid</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p><strong>Kalandus ja Linnuvaatlus Tudengiselts (KALTS)</strong> asutati 2023. aastal rühma loodushuviliste tudengite poolt. Meie eesmärk on ühendada inimesi, kes naudivad väljas olemist, looduse vaatlemist ja kalapüüki.</p>
+        <p>Selts korraldab regulaarselt ühisüritusi: ekskursioone, vaatluspäevi, kalapüügiretki ja koolitusi nii algajatele kui kogenutele. Käime Eesti parimatel kalapüügikohtadel ja linnuvaatlusaladel — Peipsi järvest Saaremaa rannaniitudeni.</p>
+        <p>Igal kuul toimub meie populaarne fotovõistlus, kus liikmed esitavad oma parimad leiud. Osalemine on avatud kõigile ja hääletab kogu selts.</p>
+
+        <div class="about-contact">
+          ✉️ &nbsp;<strong>klt@tudeng.ee</strong><br>
+          📸 &nbsp;<strong>Instagram:</strong> @klt_selts<br>
+          📍 &nbsp;<strong>Kohtumised:</strong> igal teisipäeval kell 18:00
+        </div>
+      </div>
+
+      <ul class="values-list">
+        <li class="val-item">
+          <span class="val-icon">🌿</span>
+          <div>
+            <strong>Loodusarmastus</strong>
+            <span>Austame iga elukat ja propageerime keskkonnasõbralikku käitumist igal retkel.</span>
+          </div>
+        </li>
+        <li class="val-item">
+          <span class="val-icon">🤝</span>
+          <div>
+            <strong>Kogukond</strong>
+            <span>Oleme rohkem kui klubi — jagame kirge looduse vastu ja toetame üksteist.</span>
+          </div>
+        </li>
+        <li class="val-item">
+          <span class="val-icon">📸</span>
+          <div>
+            <strong>Dokumenteerimine</strong>
+            <span>Jäädvustame oma avastused fotodele ja ehitame ühist loodusegaleriid.</span>
+          </div>
+        </li>
+        <li class="val-item">
+          <span class="val-icon">🏆</span>
+          <div>
+            <strong>Terve konkurents</strong>
+            <span>Igakuised võistlused hoiavad motivatsiooni üleval ja toovad parimad leiud esile.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section-head">
+      <span class="section-tag">Tiim</span>
+      <h2 class="section-title">Juhatus</h2>
+      <p class="section-sub">Seltsi korraldusmeeskond</p>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar" style="background: #c8ddd9;">🎣</div>
+        <h4>Gen-Bert Läks</h4>
+        <div class="role">Esimees</div>
+        <div class="dept">Kalastuse spetsialist</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar" style="background: #ddeef4;">🦅</div>
+        <h4>Jaanus Tuli</h4>
+        <div class="role">Aseesimees</div>
+        <div class="dept">Linnuvaatluse koordinaator</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar" style="background: #f5f0e8;">📸</div>
+        <h4>Kenert Kustov</h4>
+        <div class="role">Meediakoordinaator</div>
+        <div class="dept">Foto- ja videotiim</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar" style="background: #e8dfd0;">📋</div>
+        <h4>Venno-Albert Soosaar</h4>
+        <div class="role">Sekretär</div>
+        <div class="dept">Ürituste korraldus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ GALERII ═══════════════ -->
+<section id="galerii">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">Galerii</span>
+      <h2 class="section-title">Parimad leiud</h2>
+      <p class="section-sub">Meie liikmete silmad ja kaameraläätsed ei maga</p>
+    </div>
+
+    <div class="tab-row">
+      <button class="tab-btn active" onclick="showTab('linnud', this)">🦅 &nbsp;Linnud</button>
+      <button class="tab-btn" onclick="showTab('kalad', this)">🐟 &nbsp;Kalad</button>
+    </div>
+
+    <!-- LINNUD -->
+    <div class="tab-content active" id="tab-linnud">
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/linnud-september.jpg" alt="Linnud, september 2025" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-gold">🏆 Kuu parim · september</span>
+          <h3>Sügisränne</h3>
+          <p>September 2025 — sügisrände tippaeg Eesti veekogude kohal.</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/linnud-detsember.jpg" alt="Linnud, detsember 2025" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-gold">🏆 Kuu parim · detsember</span>
+          <h3>Talvine külastaja</h3>
+          <p>Detsember 2025 — talvised linnud on kohale jõudnud.</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/linnud-marts.jpg" alt="Linnud, märts 2026" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-teal">Kevadränne</span>
+          <h3>Kevade tulekul</h3>
+          <p>Märts 2026 — esimesed rändlinnud saabuvad tagasi Eestisse.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- KALAD -->
+    <div class="tab-content" id="tab-kalad">
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/forell-märts.jpg" alt="Forell, märts 2026" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-gold">🏆 Kuu parim · märts</span>
+          <h3>Forell — 7,2 kg</h3>
+          <p>Muljetavaldav forell märtsikuust. Märts 2026.</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/september.jpg" alt="Haug, september 2025" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-gold">🏆 Kuu parim · september</span>
+          <h3>Haug</h3>
+          <p>Suur haug loojangusel õhtul. September 2025.</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/oktoober.jpg" alt="Ahven, oktoober 2025" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-gold">🏆 Kuu parim · oktoober</span>
+          <h3>Ahven</h3>
+          <p>Kena ahven peegelsilea järve taustal. Oktoober 2025.</p>
+        </div>
+      </div>
+      <div class="gallery-card">
+        <div class="gallery-img">
+          <img src="pildid/november.jpg" alt="Haug, november 2025" />
+        </div>
+        <div class="gallery-body">
+          <span class="badge badge-gold">🏆 Kuu parim · november</span>
+          <h3>Haug</h3>
+          <p>Muljetavaldav haug pilves sügispäeval. November 2025.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <strong>Kalandus ja Linnuvaatlus Tudengiselts</strong><br>
+  <a href="mailto:klt@tudeng.ee">klt@tudeng.ee</a> &nbsp;·&nbsp;
+  <a href="#">@klt_selts</a> &nbsp;·&nbsp;
+  Igal teisipäeval kell 18:00
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeLightbox()">
+  <button id="lb-close" onclick="closeLightbox()">✕</button>
+  <img id="lb-img" src="" alt="" onclick="event.stopPropagation()" />
+</div>
+
+<script>
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  function showSection(id) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.getElementById('nav-' + id).classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    nav.classList.remove('scrolled');
+  }
+
+  function showTab(id, btn) {
+    document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  document.querySelectorAll('.gallery-img img').forEach(img => {
+    img.style.cursor = 'zoom-in';
+    img.addEventListener('click', () => openLightbox(img.src, img.alt));
+  });
+
+  function openLightbox(src, alt) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lb-img').src = src;
+    document.getElementById('lb-img').alt = alt;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+</script>
+
+</body>
+</html>
